@@ -20,7 +20,7 @@ The Botliy API lets you deeply integrate your Discord bot with the platform. Pos
 | Auth        | Bearer Token (Authorization header) |
 | Rate Limit  | 20 requests / second per IP  |
 
-## Authentication
+## authorization
 
 All authenticated endpoints require a Bearer token in the `Authorization` header. You can find your API token on your bot's dashboard page.
 
@@ -50,6 +50,6 @@ The API enforces a limit of **20 requests per second** per IP address. Exceeding
 
 If you run into issues or discover a problem with the API, reach out in our Discord server's `#api-support` channel. We typically respond within a few hours.
 
-[Join our Discord →](https://discord.gg/botliy)
+[Join our Discord →](https://discord.gg/NB4TgjvyTk)
 
 :::

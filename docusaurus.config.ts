@@ -29,7 +29,12 @@ const config: Config = {
   projectName: 'botliy-docs',
 
   onBrokenLinks: 'throw',
-  onBrokenMarkdownLinks: 'warn',
+
+  markdown: {
+    hooks: {
+      onBrokenMarkdownLinks: 'warn',
+    },
+  },
 
   i18n: {
     defaultLocale: 'en',
@@ -99,7 +104,7 @@ const config: Config = {
           position: 'right',
         },
         {
-          href: 'https://discord.gg/botliy',
+          href: 'https://discord.gg/NB4TgjvyTk',
           label: 'Discord',
           position: 'right',
         },
@@ -118,14 +123,14 @@ const config: Config = {
           title: 'Documentation',
           items: [
             { label: 'Introduction', to: '/docs/intro' },
-            { label: 'Authentication', to: '/docs/authentication' },
+            { label: 'authorization', to: '/docs/authorization' },
             { label: 'Webhooks', to: '/docs/webhooks' },
           ],
         },
         {
           title: 'Community',
           items: [
-            { label: 'Discord Server', href: 'https://discord.gg/botliy' },
+            { label: 'Discord Server', href: 'https://discord.gg/NB4TgjvyTk' },
             { label: 'GitHub', href: 'https://github.com/Botliy' },
           ],
         },
